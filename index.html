@@ -100,6 +100,11 @@ html:not(.js) .cal .d5{background:#d9598f;color:#fff}
 html:not(.js) .box::after{display:none}
 .box,.hoop{animation:halo 2.4s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.box,.box::after,.hoop{animation:none}}
+.info{margin:0 0 1.6rem;padding:1rem .8rem;border:2px solid var(--gold);border-radius:28px;background:#fffdf8cc;animation:soft 3s ease-in-out infinite}
+.info h2{font-size:2.4rem}
+@keyframes soft{0%,100%{box-shadow:0 0 6px #ffd97a66}50%{box-shadow:0 0 18px 3px #ffd97abb}}
+@media(prefers-reduced-motion:reduce){.info{animation:none;box-shadow:0 0 10px #ffd97a88}}
+.count{gap:.25rem}.count div{min-width:2.9rem}
 </style>
 </head>
 <body>
@@ -129,18 +134,20 @@ document.documentElement.classList.add('js');
 <h2>Save the date</h2>
 <div class="hoop"><div><b>February 2027</b><div class="cal"><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b><b>S</b><i>1</i><i>2</i><i>3</i><i>4</i><i class="d5">5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i></div></div></div>
 <p>Friday, 5 February 2027</p>
-<h2>Counting down</h2>
-<div class="count" id="count"></div>
+<div class="info"><h2>Counting down</h2>
+<div class="count" id="count"></div></div>
 </section>
 <section>
-<h2>Ring ceremony</h2><p>Friday, 5 February 2027<br>11:00 am</p>
-<h2>Wedding ceremony</h2><p>Friday, 5 February 2027<br>1:00 pm</p>
-<h2>Venue</h2><p>Aqua Valley Restaurant</p>
-<a href="https://www.google.com/maps/search/?api=1&query=Aqua+Valley+Restaurant" target="_blank" rel="noopener">View on map</a>
+<div class="info"><h2>Ring ceremony</h2><p>Friday, 5 February 2027<br>11:00 am</p>
+</div>
+<div class="info"><h2>Wedding ceremony</h2><p>Friday, 5 February 2027<br>1:00 pm</p>
+</div>
+<div class="info"><h2>Venue</h2><p>Aqua Valley Restaurant</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Aqua+Valley+Restaurant" target="_blank" rel="noopener">View on map</a></div>
 </section>
 <section>
-<h2>With best compliments</h2><p>From both our families.<br>Your presence will be our greatest blessing.</p>
-<a href="https://wa.me/?text=Yes%2C%20we%20will%20be%20there%20for%20Keyur%20and%20Nidhi%E2%80%99s%20wedding!" target="_blank" rel="noopener">Accept on WhatsApp</a>
+<div class="info"><h2>With best compliments</h2><p>From both our families.<br>Your presence will be our greatest blessing.</p>
+<a href="https://wa.me/?text=Yes%2C%20we%20will%20be%20there%20for%20Keyur%20and%20Nidhi%E2%80%99s%20wedding!" target="_blank" rel="noopener">Accept on WhatsApp</a></div>
 </section>
 </main>
 <script>
